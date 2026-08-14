@@ -1,0 +1,6 @@
+{
+  "name": "Gia Sư Hóa Học Lớp 10",
+  "description": "Gia Sư Hóa Học Lớp 10 - Tác giả: Vương Thảo. Ứng dụng ôn tập trắc nghiệm tùy biến, lưu trữ lịch sử làm bài, xuất file Excel bảng điểm chi tiết, giấy chứng nhận 16:9 danh dự, giải chi tiết SGK và thí nghiệm mô phỏng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
